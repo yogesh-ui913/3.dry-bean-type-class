@@ -1,0 +1,1 @@
+# 3.dry-bean-type-class
