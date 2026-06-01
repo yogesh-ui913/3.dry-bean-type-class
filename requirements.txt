@@ -1,0 +1,11 @@
+streamlit
+scikit-learn
+pandas
+numpy
+svm
+scipy
+imbalanced-learn
+openpyxl
+pyarrow
+ipykernel
+
